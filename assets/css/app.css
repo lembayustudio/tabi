@@ -22,3 +22,11 @@
 
 /* Installed web app: paint the top safe area, keep content below system icons. */
 @supports (-webkit-touch-callout: none){@media (display-mode: standalone){body::before{content:"";display:block;height:env(safe-area-inset-top,0px);background:var(--accent)}.top,main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}.bottom{padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px))}.more-menu{right:max(12px,env(safe-area-inset-right,0px),calc((100vw - 740px)/2))}}}
+
+/* Subtle itinerary disclosure motion */
+details[data-detail]>summary{position:relative;padding-right:24px}
+details[data-detail]>summary::before,details[data-detail]>summary::after{content:"";position:absolute;right:2px;top:50%;width:12px;height:1.5px;border-radius:2px;background:currentColor;transform:translateY(-50%);transition:transform 220ms ease}
+details[data-detail]>summary::before{transform:translateY(-50%) rotate(90deg)}
+details[data-detail][open]>summary::before,details[data-detail][data-expanded=true]>summary::before{transform:translateY(-50%) rotate(0)}
+details[data-detail][data-expanded=false]>summary::before{transform:translateY(-50%) rotate(90deg)}
+@media(prefers-reduced-motion:reduce){details[data-detail]>summary::before,details[data-detail]>summary::after{transition:none}}
