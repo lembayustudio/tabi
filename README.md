@@ -6,3 +6,5 @@ Serve this folder over HTTPS or localhost (e.g. `python -m http.server 8000`). D
 Open site, import separately delivered itinerary.json on each family device and wait for Offline ready. Android: Install app / Add to Home screen; iPhone: Safari Share > Add to Home Screen. Offline cache applies to app shell; itinerary and user state are stored locally. Google Maps and source links may require internet. Clearing browser storage deletes data; export backups via Notes. No device sync. Status cycles Pending > Done > Skipped > Pending. Prayer times are static, source-labeled. Rate is manual. Original estimates are not combined. No live verification.
 
 Bump service worker cache name when updating static files. Preserve itinerary activity IDs for existing progress. Importing an itinerary replaces current itinerary but retains notes, expenses and status IDs; backup import replaces state after confirmation.
+
+GitHub Pages enabled.
