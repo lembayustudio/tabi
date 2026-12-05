@@ -1,4 +1,4 @@
-# Tabi v1.2.1
+# Tabi v1.2.2
 Static mobile-first PWA. No runtime dependencies, external API, analytics or backend.
 
 Serve this folder over HTTPS or localhost (e.g. `python -m http.server 8000`). Do not open index.html as file://. GitHub Pages: upload contents of this folder to repository root, then Settings > Pages > Deploy from a branch > main / root. All paths are relative. Never upload the private itinerary or backups. GitHub Pages is public.
@@ -9,3 +9,5 @@ Release policy: every shipped app update must bump the public semantic version (
 
 GitHub Pages enabled.
 More > Edit details edits existing daily titles and activity details locally; IDs, dates and stored progress remain unchanged. Export a backup before large edits.
+
+iOS standalone uses black-translucent status bar metadata and a red top safe-area strip; actual system bar rendering is device-dependent. Verify on installed iPhone web app.
