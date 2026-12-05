@@ -1,4 +1,4 @@
-# Tabi v1.1.1
+# Tabi v1.1.2
 Static mobile-first PWA. No runtime dependencies, external API, analytics or backend.
 
 Serve this folder over HTTPS or localhost (e.g. `python -m http.server 8000`). Do not open index.html as file://. GitHub Pages: upload contents of this folder to repository root, then Settings > Pages > Deploy from a branch > main / root. All paths are relative. Never upload the private itinerary or backups. GitHub Pages is public.
