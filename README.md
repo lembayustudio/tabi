@@ -1,10 +1,10 @@
-# Tabi v1.0.0
+# Tabi v1.1.0
 Static mobile-first PWA. No runtime dependencies, external API, analytics or backend.
 
 Serve this folder over HTTPS or localhost (e.g. `python -m http.server 8000`). Do not open index.html as file://. GitHub Pages: upload contents of this folder to repository root, then Settings > Pages > Deploy from a branch > main / root. All paths are relative. Never upload the private itinerary or backups. GitHub Pages is public.
 
 Open site, import separately delivered itinerary.json on each family device and wait for Offline ready. Android: Install app / Add to Home screen; iPhone: Safari Share > Add to Home Screen. Offline cache applies to app shell; itinerary and user state are stored locally. Google Maps and source links may require internet. Clearing browser storage deletes data; export backups via Notes. No device sync. Status cycles Pending > Done > Skipped > Pending. Prayer times are static, source-labeled. Rate is manual. Original estimates are not combined. No live verification.
 
-Bump service worker cache name when updating static files. Preserve itinerary activity IDs for existing progress. Importing an itinerary replaces current itinerary but retains notes, expenses and status IDs; backup import replaces state after confirmation.
+Release policy: every shipped app update must bump the public semantic version (patch for fixes and UI refinements, minor for compatible features, major for breaking changes), update the header and Notes version, append a dated changelog entry while retaining release history, update this README, and synchronize the service worker cache name and app cache check in the same commit. Keep the manifest identity and local storage keys stable. Preserve itinerary activity IDs for existing progress. Importing an itinerary replaces current itinerary but retains notes, expenses and status IDs; backup import replaces state after confirmation.
 
 GitHub Pages enabled.
