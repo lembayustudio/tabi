@@ -1,5 +1,5 @@
 export const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-export const todayJST=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+export const todayJST=(date=new Date())=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date).map(x=>[x.type,x.value]));return `${p.year}-${p.month}-${p.day}`};
 export function validTrip(t){if(!t||!Array.isArray(t.days)||!t.days.length||t.days.length>100)return false;const ids=new Set();let prev='';for(const d of t.days){if(!d||!/^\d{4}-\d{2}-\d{2}$/.test(d.date)||d.date<=prev||!Array.isArray(d.activities)||typeof d.title!=='string')return false;prev=d.date;for(const a of d.activities){if(!a||typeof a.id!=='string'||!/^[-\w]+$/.test(a.id)||ids.has(a.id)||typeof a.title!=='string')return false;ids.add(a.id);if(a.time!=null&&!/^([01]\d|2[0-3]):[0-5]\d$/.test(a.time))return false}}return true}
 export const maps=p=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p);
 export const money=(n,c)=>new Intl.NumberFormat('ms-MY',{style:'currency',currency:c,maximumFractionDigits:c==='JPY'?0:2}).format(n);
