@@ -25,8 +25,10 @@
 
 /* Subtle itinerary disclosure motion */
 details[data-detail]>summary{position:relative;padding-right:24px}
-details[data-detail]>summary::before,details[data-detail]>summary::after{content:"";position:absolute;right:2px;top:50%;width:12px;height:1.5px;border-radius:2px;background:currentColor;transform:translateY(-50%);transition:transform 220ms ease}
+details[data-detail]>summary::before,details[data-detail]>summary::after{content:"";position:absolute;right:2px;top:50%;width:12px;height:1.5px;border-radius:2px;background:currentColor;transform:translateY(-50%);transition:transform 320ms cubic-bezier(.4,0,.2,1)}
 details[data-detail]>summary::before{transform:translateY(-50%) rotate(90deg)}
 details[data-detail][open]>summary::before,details[data-detail][data-expanded=true]>summary::before{transform:translateY(-50%) rotate(0)}
 details[data-detail][data-expanded=false]>summary::before{transform:translateY(-50%) rotate(90deg)}
 @media(prefers-reduced-motion:reduce){details[data-detail]>summary::before,details[data-detail]>summary::after{transition:none}}
+
+details[data-detail]>summary{-webkit-tap-highlight-color:transparent;background:transparent;user-select:none;-webkit-user-select:none}details[data-detail]>summary:active{background:transparent}details[data-detail]>summary:focus:not(:focus-visible){outline:none}
