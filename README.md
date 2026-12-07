@@ -1,4 +1,4 @@
-# Tabi v1.3.2
+# Tabi v1.3.3
 Static mobile-first PWA. No runtime dependencies, external API, analytics or backend.
 
 Serve this folder over HTTPS or localhost (e.g. `python -m http.server 8000`). Do not open index.html as file://. GitHub Pages: upload contents of this folder to repository root, then Settings > Pages > Deploy from a branch > main / root. All paths are relative. Never upload the private itinerary or backups. GitHub Pages is public.
@@ -15,3 +15,5 @@ iOS standalone uses black-translucent status bar metadata and a red top safe-are
 More > Phrasebook includes 67 Japanese travel phrases in 8 categories, with Malay, romaji and Japanese search, copy and large display. Phrasebook data is bundled locally and precached; no API. Audio pronunciation is not included.
 
 Phrasebook categories use a single horizontally scrollable row, with a partial next-chip cue on mobile.
+
+Interface language: English for general UI, date labels and feedback; Malay for prayer content and phrase meanings. Personal itinerary and notes are not translated.
